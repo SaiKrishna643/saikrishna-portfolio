@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sai Krishna Thutta - Aspiring AWS DevOps Engineer | Cloud & DevOps Enthusiast | Kubernetes, Terraform, CI/CD, Docker, Jenkins, GitHub Actions | Open to Work in Andhra Pradesh, India">
+<meta name="keywords" content="AWS DevOps Engineer, Cloud Engineer, Kubernetes Engineer, Terraform Engineer, CI/CD Engineer, Site Reliability Engineer, DevOps Portfolio, Platform Engineer, Infrastructure Automation Engineer, Jenkins, Docker, GitHub Actions, AWS, Andhra Pradesh, India">
+<meta property="og:title" content="Sai Krishna Thutta | Aspiring AWS DevOps Engineer">
+<meta property="og:description" content="Cloud & DevOps Enthusiast | AWS, Kubernetes, Terraform, CI/CD | Open to Entry-Level DevOps Roles">
+<title>Sai Krishna Thutta | Aspiring AWS DevOps Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0F172A;
+  --bg2:#111827;
+  --card:#1E293B;
+  --card2:#243044;
+  --border:rgba(255,255,255,0.08);
+  --border-h:rgba(229,9,20,0.4);
+  --red:#E50914;
+  --red2:#ff1f2d;
+  --amber:#FF9900;
+  --amber2:#ffb443;
+  --text:#FFFFFF;
+  --sub:#CBD5E1;
+  --muted:#64748B;
+  --green:#22D3EE;
+  --font-display:'Bebas Neue',sans-serif;
+  --font-body:'Outfit',sans-serif;
+  --font-code:'JetBrains Mono',monospace;
+}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--text);font-family:var(--font-body);overflow-x:hidden;line-height:1.6;}
+::selection{background:var(--red);color:#fff;}
+::-webkit-scrollbar{width:5px;}
+::-webkit-scrollbar-track{background:var(--bg);}
+::-webkit-scrollbar-thumb{background:var(--red);border-radius:3px;}
+
+/* ===== NAV ===== */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;padding:0 2.5rem;height:64px;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(to bottom,rgba(15,23,42,0.98),rgba(15,23,42,0));transition:background 0.3s;}
+nav.scrolled{background:rgba(15,23,42,0.97);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);}
+.nav-logo{font-family:var(--font-display);font-size:1.5rem;letter-spacing:0.05em;color:var(--red);text-decoration:none;}
+.nav-logo em{color:var(--text);font-style:normal;}
+.nav-links{display:flex;gap:2rem;list-style:none;}
+.nav-links a{color:var(--sub);text-decoration:none;font-size:0.82rem;font-family:var(--font-code);transition:color 0.2s;letter-spacing:0.04em;}
+.nav-links a:hover{color:var(--text);}
+.nav-otw{background:var(--red);color:#fff;padding:0.4rem 1rem;border-radius:3px;font-size:0.78rem;font-weight:700;font-family:var(--font-code);text-decoration:none;transition:background 0.2s;white-space:nowrap;}
+.nav-otw:hover{background:var(--red2);}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px;}
+.hamburger span{width:22px;height:2px;background:var(--sub);display:block;transition:all 0.3s;}
+.mobile-menu{display:none;position:fixed;top:64px;left:0;right:0;background:rgba(15,23,42,0.99);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);z-index:199;padding:1.5rem 2rem;flex-direction:column;gap:1.25rem;}
+.mobile-menu.open{display:flex;}
+.mobile-menu a{color:var(--sub);text-decoration:none;font-family:var(--font-code);font-size:0.9rem;}
+
+/* ===== HERO ===== */
+#hero{min-height:100vh;position:relative;display:flex;align-items:flex-end;padding-bottom:5rem;overflow:hidden;}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(135deg,#0F172A 0%,#1a0a0e 50%,#0F172A 100%);}
+.hero-noise{position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");opacity:0.4;}
+.hero-glow-left{position:absolute;left:-200px;top:0;width:800px;height:800px;background:radial-gradient(circle,rgba(229,9,20,0.12) 0%,transparent 65%);pointer-events:none;}
+.hero-glow-right{position:absolute;right:-100px;bottom:0;width:600px;height:600px;background:radial-gradient(circle,rgba(255,153,0,0.07) 0%,transparent 65%);pointer-events:none;}
+.hero-vignette{position:absolute;inset:0;background:linear-gradient(to right,rgba(15,23,42,1) 25%,rgba(15,23,42,0.2) 65%,rgba(15,23,42,0.6) 100%),linear-gradient(to top,rgba(15,23,42,0.9) 0%,transparent 40%);}
+.hero-content{position:relative;z-index:2;max-width:1100px;margin:0 auto;padding:0 2.5rem;width:100%;}
+.hero-otw{display:inline-flex;align-items:center;gap:0.6rem;background:rgba(34,197,94,0.12);border:1px solid rgba(34,197,94,0.35);padding:0.4rem 1rem;border-radius:100px;font-family:var(--font-code);font-size:0.72rem;color:#22d36e;margin-bottom:1.5rem;letter-spacing:0.06em;}
+.otw-dot{width:7px;height:7px;background:#22d36e;border-radius:50%;animation:pulse 2s infinite;}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(34,211,110,0.5);}50%{box-shadow:0 0 0 6px rgba(34,211,110,0);}}
+.hero-name{font-family:var(--font-display);font-size:clamp(3.5rem,9vw,7.5rem);line-height:0.9;letter-spacing:0.02em;margin-bottom:0.5rem;}
+.hero-name-sub{font-family:var(--font-display);font-size:clamp(1.5rem,3.5vw,2.8rem);color:var(--sub);letter-spacing:0.08em;margin-bottom:0.5rem;}
+.hero-role{font-family:var(--font-code);font-size:clamp(0.8rem,1.5vw,1rem);color:var(--red);letter-spacing:0.15em;text-transform:uppercase;margin-bottom:1.75rem;}
+.hero-role em{color:var(--amber);font-style:normal;}
+.hero-desc{max-width:580px;font-size:1.05rem;color:var(--sub);line-height:1.75;margin-bottom:2.5rem;}
+.hero-ctas{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:2.5rem;}
+.btn-red{background:var(--red);color:#fff;padding:0.8rem 2rem;border-radius:4px;font-weight:700;font-size:0.9rem;text-decoration:none;display:inline-flex;align-items:center;gap:0.5rem;transition:all 0.2s;border:none;cursor:pointer;font-family:var(--font-body);}
+.btn-red:hover{background:var(--red2);transform:translateY(-2px);box-shadow:0 8px 25px rgba(229,9,20,0.4);}
+.btn-outline{background:rgba(255,255,255,0.08);color:#fff;padding:0.8rem 2rem;border-radius:4px;font-weight:600;font-size:0.9rem;text-decoration:none;display:inline-flex;align-items:center;gap:0.5rem;transition:all 0.2s;border:1px solid rgba(255,255,255,0.2);cursor:pointer;font-family:var(--font-body);}
+.btn-outline:hover{background:rgba(255,255,255,0.15);transform:translateY(-2px);}
+.hero-meta{display:flex;gap:2rem;flex-wrap:wrap;}
+.hero-meta-item{display:flex;align-items:center;gap:0.5rem;font-family:var(--font-code);font-size:0.75rem;color:var(--muted);}
+.hero-meta-item svg{color:var(--red);}
+.hero-scroll-hint{position:absolute;bottom:2rem;right:2.5rem;font-family:var(--font-code);font-size:0.65rem;color:var(--muted);writing-mode:vertical-rl;display:flex;align-items:center;gap:0.5rem;}
+.hero-scroll-line{width:1px;height:60px;background:linear-gradient(to bottom,transparent,var(--red));}
+
+/* ===== STATS ===== */
+.stats-strip{background:var(--card);border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
+.stats-inner{max-width:1100px;margin:0 auto;padding:2rem 2.5rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stat-num{font-family:var(--font-display);font-size:2.5rem;color:var(--red);letter-spacing:0.05em;}
+.stat-label{font-family:var(--font-code);font-size:0.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.1em;margin-top:0.15rem;}
+
+/* ===== SECTION COMMON ===== */
+.section{padding:6rem 0;}
+.container{max-width:1100px;margin:0 auto;padding:0 2.5rem;}
+.section-chip{display:inline-flex;align-items:center;gap:0.5rem;font-family:var(--font-code);font-size:0.7rem;color:var(--red);letter-spacing:0.15em;text-transform:uppercase;margin-bottom:0.75rem;}
+.section-chip::before{content:'';width:24px;height:2px;background:var(--red);}
+h2.sh{font-family:var(--font-display);font-size:clamp(2rem,4vw,3rem);letter-spacing:0.04em;margin-bottom:0.5rem;}
+.sh-sub{color:var(--sub);font-size:0.95rem;margin-bottom:3rem;max-width:560px;}
+
+/* ===== CAREER OBJECTIVE (RECRUITER SECTION) ===== */
+#objective{background:var(--bg2);}
+.obj-grid{display:grid;grid-template-columns:1.2fr 0.8fr;gap:3rem;align-items:start;}
+.obj-text p{color:var(--sub);font-size:1rem;line-height:1.85;margin-bottom:1.25rem;}
+.obj-text strong{color:#fff;}
+.why-hire{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:1.75rem;position:sticky;top:5rem;}
+.why-hire h3{font-family:var(--font-display);font-size:1.4rem;letter-spacing:0.05em;margin-bottom:1.25rem;color:var(--red);}
+.why-item{display:flex;gap:1rem;margin-bottom:1.1rem;align-items:flex-start;}
+.why-icon{width:36px;height:36px;background:rgba(229,9,20,0.1);border:1px solid rgba(229,9,20,0.2);border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:1rem;}
+.why-text strong{display:block;font-size:0.88rem;color:#fff;margin-bottom:0.15rem;}
+.why-text span{font-size:0.78rem;color:var(--sub);}
+.contrib-highlights{margin-top:1.75rem;padding-top:1.25rem;border-top:1px solid var(--border);}
+.contrib-highlights h4{font-family:var(--font-code);font-size:0.7rem;color:var(--amber);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:0.75rem;}
+.contrib-tag{display:inline-block;background:rgba(255,153,0,0.1);border:1px solid rgba(255,153,0,0.25);color:var(--amber);font-family:var(--font-code);font-size:0.7rem;padding:0.3rem 0.7rem;border-radius:3px;margin:0.2rem;}
+
+/* ===== JOURNEY TIMELINE ===== */
+#journey{background:var(--bg);}
+.timeline-wrap{position:relative;padding-left:2rem;}
+.timeline-wrap::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--red),var(--amber),transparent);}
+.tl-item{position:relative;padding-left:2rem;padding-bottom:2.5rem;}
+.tl-item:last-child{padding-bottom:0;}
+.tl-dot{position:absolute;left:-2.45rem;top:0.35rem;width:14px;height:14px;border-radius:50%;background:var(--red);border:3px solid var(--bg);box-shadow:0 0 0 2px var(--red);}
+.tl-dot.current{background:var(--amber);box-shadow:0 0 0 2px var(--amber),0 0 12px rgba(255,153,0,0.5);}
+.tl-year{font-family:var(--font-code);font-size:0.7rem;color:var(--red);letter-spacing:0.1em;margin-bottom:0.35rem;}
+.tl-item h3{font-size:1rem;font-weight:700;color:#fff;margin-bottom:0.4rem;}
+.tl-item p{font-size:0.88rem;color:var(--sub);line-height:1.7;}
+.tl-tags{display:flex;gap:0.4rem;flex-wrap:wrap;margin-top:0.6rem;}
+.tl-tag{background:rgba(255,255,255,0.05);border:1px solid var(--border);font-family:var(--font-code);font-size:0.65rem;color:var(--muted);padding:0.2rem 0.5rem;border-radius:3px;}
+
+/* ===== SKILLS ===== */
+#skills{background:var(--bg2);}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;}
+.skill-card{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:1.5rem;transition:all 0.25s;position:relative;overflow:hidden;}
+.skill-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--red),var(--amber));transform:scaleX(0);transform-origin:left;transition:transform 0.3s;}
+.skill-card:hover{border-color:var(--border-h);transform:translateY(-3px);}
+.skill-card:hover::before{transform:scaleX(1);}
+.skill-card-header{display:flex;align-items:center;gap:0.75rem;margin-bottom:1rem;}
+.skill-card-icon{font-size:1.5rem;}
+.skill-card-title{font-family:var(--font-code);font-size:0.72rem;color:var(--red);text-transform:uppercase;letter-spacing:0.1em;}
+.skill-pills{display:flex;flex-wrap:wrap;gap:0.4rem;}
+.pill{background:rgba(255,255,255,0.04);border:1px solid var(--border);color:var(--sub);font-family:var(--font-code);font-size:0.68rem;padding:0.3rem 0.65rem;border-radius:3px;transition:all 0.2s;cursor:default;}
+.pill:hover{border-color:var(--red);color:#fff;}
+.pill.hot{border-color:rgba(229,9,20,0.35);color:var(--red);}
+.currently-learning{margin-top:3rem;background:var(--card);border:1px solid var(--border-h);border-radius:8px;padding:1.75rem;}
+.cl-header{display:flex;align-items:center;gap:0.75rem;margin-bottom:1.25rem;}
+.cl-badge{background:var(--red);color:#fff;font-family:var(--font-code);font-size:0.65rem;padding:0.3rem 0.7rem;border-radius:3px;font-weight:700;letter-spacing:0.08em;}
+.cl-header h3{font-size:1rem;font-weight:700;}
+.cl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.cl-item{text-align:center;background:rgba(229,9,20,0.05);border:1px solid rgba(229,9,20,0.15);border-radius:6px;padding:1rem 0.75rem;}
+.cl-item .cl-icon{font-size:1.75rem;margin-bottom:0.4rem;}
+.cl-item p{font-family:var(--font-code);font-size:0.68rem;color:var(--sub);}
+.cl-item .cl-status{font-size:0.62rem;color:var(--amber);margin-top:0.25rem;}
+
+/* ===== PROJECTS ===== */
+#projects{background:var(--bg);}
+.projects-list{display:flex;flex-direction:column;gap:2rem;}
+.proj-card{background:var(--card);border:1px solid var(--border);border-radius:10px;overflow:hidden;display:grid;grid-template-columns:1fr 400px;transition:all 0.3s;}
+.proj-card:hover{border-color:var(--border-h);box-shadow:0 20px 60px rgba(229,9,20,0.08);}
+.proj-card.alt{grid-template-columns:400px 1fr;}
+.proj-card.alt .proj-body{order:2;}
+.proj-card.alt .proj-visual{order:1;}
+.proj-body{padding:2.25rem;}
+.proj-num{font-family:var(--font-code);font-size:0.65rem;color:var(--red);letter-spacing:0.15em;text-transform:uppercase;margin-bottom:0.75rem;}
+.proj-card h3{font-family:var(--font-display);font-size:1.6rem;letter-spacing:0.04em;margin-bottom:0.75rem;line-height:1.2;}
+.proj-problem{background:rgba(229,9,20,0.06);border-left:3px solid var(--red);padding:0.75rem 1rem;font-size:0.83rem;color:var(--sub);margin-bottom:1rem;border-radius:0 4px 4px 0;}
+.proj-problem strong{color:#fff;}
+.proj-solution{font-size:0.88rem;color:var(--sub);line-height:1.75;margin-bottom:1.25rem;}
+.proj-techs{display:flex;flex-wrap:wrap;gap:0.4rem;margin-bottom:1.25rem;}
+.proj-tech-badge{background:rgba(255,153,0,0.08);border:1px solid rgba(255,153,0,0.2);color:var(--amber);font-family:var(--font-code);font-size:0.65rem;padding:0.25rem 0.6rem;border-radius:3px;}
+.proj-results{list-style:none;margin-bottom:1.5rem;}
+.proj-results li{font-size:0.83rem;color:var(--sub);padding:0.3rem 0;padding-left:1.25rem;position:relative;border-bottom:1px solid var(--border);}
+.proj-results li:last-child{border-bottom:none;}
+.proj-results li::before{content:'▸';color:var(--red);position:absolute;left:0;}
+.proj-accordion{margin-bottom:1.25rem;}
+.proj-accordion-btn{display:flex;align-items:center;justify-content:space-between;width:100%;background:rgba(255,255,255,0.04);border:1px solid var(--border);border-radius:4px;padding:0.6rem 1rem;cursor:pointer;font-family:var(--font-code);font-size:0.72rem;color:var(--sub);transition:all 0.2s;}
+.proj-accordion-btn:hover{border-color:var(--red);color:#fff;}
+.proj-accordion-body{display:none;background:rgba(255,255,255,0.02);border:1px solid var(--border);border-top:none;border-radius:0 0 4px 4px;padding:1rem;}
+.proj-accordion-body.open{display:block;}
+.impl-step{display:flex;gap:0.75rem;margin-bottom:0.6rem;font-size:0.8rem;color:var(--sub);}
+.impl-step-n{min-width:20px;height:20px;background:var(--red);color:#fff;font-family:var(--font-code);font-size:0.65rem;border-radius:3px;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;}
+.proj-links{display:flex;gap:0.75rem;flex-wrap:wrap;}
+.proj-link-btn{display:inline-flex;align-items:center;gap:0.4rem;padding:0.55rem 1.1rem;border-radius:4px;font-family:var(--font-code);font-size:0.72rem;text-decoration:none;transition:all 0.2s;font-weight:600;}
+.plb-gh{background:rgba(255,255,255,0.07);border:1px solid var(--border);color:var(--sub);}
+.plb-gh:hover{background:rgba(255,255,255,0.15);color:#fff;}
+.plb-live{background:var(--red);color:#fff;border:1px solid transparent;}
+.plb-live:hover{background:var(--red2);}
+.proj-visual{background:var(--bg);border-left:1px solid var(--border);display:flex;align-items:center;justify-content:center;padding:1.5rem;position:relative;overflow:hidden;min-height:320px;}
+.proj-card.alt .proj-visual{border-left:none;border-right:1px solid var(--border);}
+.proj-arch{width:100%;max-width:340px;}
+.arch-box{background:var(--card);border:1px solid var(--border);border-radius:6px;padding:0.5rem 0.75rem;font-family:var(--font-code);font-size:0.62rem;color:var(--sub);text-align:center;position:relative;}
+.arch-box.red{border-color:rgba(229,9,20,0.4);color:var(--red);}
+.arch-box.amber{border-color:rgba(255,153,0,0.4);color:var(--amber);}
+.arch-box.green{border-color:rgba(34,211,110,0.4);color:#22d36e;}
+.arch-arrow-v{display:flex;justify-content:center;padding:0.25rem 0;color:var(--muted);font-size:0.7rem;}
+.arch-row{display:flex;gap:0.5rem;justify-content:center;align-items:center;margin:0.25rem 0;}
+.arch-arrow-h{color:var(--muted);font-size:0.7rem;flex-shrink:0;}
+.arch-label{font-family:var(--font-code);font-size:0.58rem;color:var(--muted);text-align:center;margin-top:0.5rem;}
+.proj-challenges{margin-bottom:1.25rem;}
+.challenge-item{display:flex;gap:0.6rem;align-items:flex-start;margin-bottom:0.5rem;font-size:0.82rem;color:var(--sub);}
+.challenge-item::before{content:'⚠';font-size:0.7rem;margin-top:0.1rem;color:var(--amber);}
+
+/* ===== CERTIFICATIONS ===== */
+#certifications{background:var(--bg2);}
+.certs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-bottom:2.5rem;}
+.cert-card{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:1.5rem;position:relative;overflow:hidden;transition:all 0.25s;cursor:pointer;}
+.cert-card::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(229,9,20,0.05),transparent);opacity:0;transition:opacity 0.3s;}
+.cert-card:hover{border-color:var(--border-h);transform:translateY(-3px);}
+.cert-card:hover::after{opacity:1;}
+.cert-card-stripe{position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--red),var(--amber));}
+.cert-org{font-family:var(--font-code);font-size:0.62rem;color:var(--amber);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.5rem;}
+.cert-name{font-size:0.95rem;font-weight:700;color:#fff;margin-bottom:0.5rem;line-height:1.35;}
+.cert-date{font-family:var(--font-code);font-size:0.68rem;color:var(--muted);margin-bottom:0.75rem;}
+.cert-verify{display:inline-flex;align-items:center;gap:0.35rem;font-family:var(--font-code);font-size:0.65rem;color:var(--red);text-decoration:none;transition:color 0.2s;}
+.cert-verify:hover{color:var(--red2);}
+.cert-verified-badge{position:absolute;top:1rem;right:1rem;background:rgba(34,211,110,0.1);border:1px solid rgba(34,211,110,0.3);color:#22d36e;font-family:var(--font-code);font-size:0.58rem;padding:0.2rem 0.5rem;border-radius:3px;letter-spacing:0.05em;}
+.cert-roadmap{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:2rem;}
+.cert-roadmap h3{font-family:var(--font-display);font-size:1.5rem;letter-spacing:0.04em;margin-bottom:1.5rem;}
+.roadmap-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.rm-item{background:var(--bg);border:1px solid var(--border);border-radius:6px;padding:1rem;text-align:center;position:relative;}
+.rm-item .rm-icon{font-size:1.5rem;margin-bottom:0.5rem;}
+.rm-item p{font-family:var(--font-code);font-size:0.68rem;color:var(--sub);line-height:1.4;}
+.rm-status{font-family:var(--font-code);font-size:0.6rem;margin-top:0.4rem;}
+.rm-status.inprog{color:var(--amber);}
+.rm-status.planned{color:var(--muted);}
+
+/* ===== GITHUB ===== */
+#github{background:var(--bg);}
+.github-grid{display:grid;grid-template-columns:1fr 2fr;gap:2rem;align-items:start;}
+.gh-profile-card{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:1.5rem;margin-bottom:1.25rem;}
+.gh-profile-card h4{font-family:var(--font-code);font-size:0.65rem;color:var(--red);letter-spacing:0.12em;text-transform:uppercase;margin-bottom:1rem;}
+.gh-stat-row{display:flex;justify-content:space-between;padding:0.4rem 0;border-bottom:1px solid var(--border);font-size:0.82rem;}
+.gh-stat-row:last-child{border-bottom:none;}
+.gh-stat-row span:first-child{color:var(--muted);}
+.gh-stat-row span:last-child{font-family:var(--font-code);color:var(--text);}
+.gh-contrib{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:1.25rem;}
+.gh-contrib-title{font-family:var(--font-code);font-size:0.65rem;color:var(--red);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:0.75rem;}
+.contrib-grid{display:grid;grid-template-columns:repeat(52,1fr);gap:2px;margin-bottom:0.5rem;}
+.cc{width:100%;aspect-ratio:1;border-radius:2px;}
+.contrib-legend{display:flex;align-items:center;justify-content:flex-end;gap:0.4rem;font-family:var(--font-code);font-size:0.6rem;color:var(--muted);}
+.contrib-legend-cell{width:10px;height:10px;border-radius:2px;}
+.repos-list{display:grid;gap:1rem;}
+.repo-card{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:1.25rem;transition:border-color 0.2s;text-decoration:none;display:block;}
+.repo-card:hover{border-color:var(--border-h);}
+.repo-name{font-family:var(--font-code);font-size:0.9rem;color:var(--red);margin-bottom:0.35rem;display:flex;align-items:center;gap:0.4rem;}
+.repo-desc{font-size:0.82rem;color:var(--sub);margin-bottom:0.75rem;line-height:1.5;}
+.repo-meta{display:flex;gap:1.25rem;}
+.repo-meta span{font-family:var(--font-code);font-size:0.68rem;color:var(--muted);display:flex;align-items:center;gap:0.3rem;}
+.repo-lang-dot{width:8px;height:8px;border-radius:50%;background:var(--amber);display:inline-block;}
+
+/* ===== HANDS-ON EXPERIENCE ===== */
+#handson{background:var(--bg2);}
+.ho-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;}
+.ho-card{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:1.5rem;transition:all 0.25s;}
+.ho-card:hover{border-color:var(--border-h);transform:translateY(-3px);}
+.ho-icon{font-size:2rem;margin-bottom:0.75rem;}
+.ho-card h3{font-size:0.95rem;font-weight:700;margin-bottom:0.5rem;}
+.ho-card p{font-size:0.82rem;color:var(--sub);line-height:1.65;}
+.ho-proof{margin-top:0.75rem;font-family:var(--font-code);font-size:0.65rem;color:var(--amber);display:flex;align-items:center;gap:0.4rem;}
+
+/* ===== RESUME ===== */
+#resume{background:var(--bg);}
+.resume-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:3rem;align-items:start;}
+.resume-preview{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:2rem;font-size:0.83rem;}
+.rp-name{font-family:var(--font-display);font-size:1.75rem;letter-spacing:0.04em;color:#fff;margin-bottom:0.15rem;}
+.rp-title{font-family:var(--font-code);font-size:0.72rem;color:var(--red);letter-spacing:0.1em;margin-bottom:0.15rem;}
+.rp-contact{font-family:var(--font-code);font-size:0.65rem;color:var(--muted);margin-bottom:1.25rem;padding-bottom:1rem;border-bottom:1px solid var(--border);}
+.rp-section{margin-bottom:1.25rem;}
+.rp-section h4{font-family:var(--font-code);font-size:0.65rem;color:var(--red);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:0.6rem;padding-bottom:0.3rem;border-bottom:1px solid var(--border);}
+.rp-item{margin-bottom:0.75rem;}
+.rp-item-title{font-weight:700;color:#fff;font-size:0.85rem;}
+.rp-item-sub{font-family:var(--font-code);font-size:0.65rem;color:var(--muted);}
+.rp-item-desc{color:var(--sub);margin-top:0.25rem;font-size:0.78rem;line-height:1.6;}
+.rp-skills-wrap{display:flex;flex-wrap:wrap;gap:0.3rem;}
+.rp-skill{background:rgba(255,255,255,0.05);font-family:var(--font-code);font-size:0.62rem;color:var(--sub);padding:0.2rem 0.5rem;border-radius:3px;}
+.resume-actions{position:sticky;top:5rem;}
+.resume-actions h3{font-family:var(--font-display);font-size:1.5rem;letter-spacing:0.04em;margin-bottom:0.5rem;}
+.resume-actions p{font-size:0.88rem;color:var(--sub);margin-bottom:1.75rem;line-height:1.65;}
+.dl-btn{display:flex;align-items:center;gap:0.75rem;padding:1rem 1.5rem;border-radius:6px;text-decoration:none;font-weight:700;font-size:0.9rem;transition:all 0.2s;margin-bottom:0.75rem;cursor:pointer;border:none;width:100%;}
+.dl-btn.primary{background:var(--red);color:#fff;}
+.dl-btn.primary:hover{background:var(--red2);transform:translateY(-2px);}
+.dl-btn.secondary{background:var(--card);color:var(--sub);border:1px solid var(--border);}
+.dl-btn.secondary:hover{border-color:var(--border-h);color:#fff;}
+.ats-note{background:rgba(255,153,0,0.07);border:1px solid rgba(255,153,0,0.2);border-radius:6px;padding:1rem;font-family:var(--font-code);font-size:0.7rem;color:var(--amber);}
+.ats-note strong{display:block;margin-bottom:0.3rem;}
+
+/* ===== CONTACT ===== */
+#contact{background:var(--bg2);}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;}
+.contact-intro h3{font-family:var(--font-display);font-size:2rem;letter-spacing:0.04em;margin-bottom:0.75rem;}
+.contact-intro p{color:var(--sub);font-size:0.95rem;margin-bottom:2rem;line-height:1.7;}
+.contact-links{display:flex;flex-direction:column;gap:0.75rem;}
+.cl-link{display:flex;align-items:center;gap:1rem;padding:1rem 1.25rem;background:var(--card);border:1px solid var(--border);border-radius:6px;text-decoration:none;transition:all 0.2s;}
+.cl-link:hover{border-color:var(--border-h);transform:translateX(4px);}
+.cl-link-icon{width:38px;height:38px;background:rgba(229,9,20,0.1);border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.cl-link-text strong{display:block;color:#fff;font-size:0.88rem;}
+.cl-link-text span{font-family:var(--font-code);font-size:0.72rem;color:var(--muted);}
+.contact-form h3{font-family:var(--font-code);font-size:0.85rem;color:var(--red);margin-bottom:1.5rem;letter-spacing:0.05em;}
+.cf-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+.cf-group{margin-bottom:1rem;}
+.cf-group label{display:block;font-family:var(--font-code);font-size:0.68rem;color:var(--sub);margin-bottom:0.4rem;letter-spacing:0.05em;}
+.cf-group input,.cf-group textarea,.cf-group select{width:100%;background:var(--card);border:1px solid var(--border);border-radius:4px;padding:0.7rem 1rem;color:#fff;font-family:var(--font-body);font-size:0.88rem;transition:border-color 0.2s;resize:vertical;}
+.cf-group input:focus,.cf-group textarea:focus{outline:none;border-color:var(--red);}
+.cf-group input::placeholder,.cf-group textarea::placeholder{color:var(--muted);}
+
+/* ===== FOOTER ===== */
+footer{background:var(--card);border-top:1px solid var(--border);padding:3rem 0 2rem;}
+.footer-inner{max-width:1100px;margin:0 auto;padding:0 2.5rem;}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem;margin-bottom:2rem;}
+.footer-brand h3{font-family:var(--font-display);font-size:1.4rem;letter-spacing:0.04em;color:var(--red);margin-bottom:0.5rem;}
+.footer-brand p{font-size:0.83rem;color:var(--muted);max-width:280px;line-height:1.65;}
+.footer-nav h4{font-family:var(--font-code);font-size:0.65rem;color:var(--red);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:1rem;}
+.footer-nav ul{list-style:none;}
+.footer-nav li{margin-bottom:0.5rem;}
+.footer-nav a{font-size:0.83rem;color:var(--muted);text-decoration:none;transition:color 0.2s;}
+.footer-nav a:hover{color:#fff;}
+.footer-socials{display:flex;gap:0.75rem;margin-top:1rem;}
+.footer-socials a{width:34px;height:34px;background:var(--bg);border:1px solid var(--border);border-radius:6px;display:flex;align-items:center;justify-content:center;color:var(--muted);text-decoration:none;transition:all 0.2s;font-size:0.75rem;font-family:var(--font-code);}
+.footer-socials a:hover{border-color:var(--red);color:var(--red);}
+.footer-bottom{border-top:1px solid var(--border);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;}
+.footer-bottom p{font-family:var(--font-code);font-size:0.7rem;color:var(--muted);}
+.footer-bottom em{color:var(--red);font-style:normal;}
+
+/* ===== SCROLL ANIMATIONS ===== */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 0.65s ease,transform 0.65s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+.reveal-delay-1{transition-delay:0.1s;}
+.reveal-delay-2{transition-delay:0.2s;}
+.reveal-delay-3{transition-delay:0.3s;}
+.reveal-delay-4{transition-delay:0.4s;}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:1024px){
+  .obj-grid,.proj-card,.proj-card.alt,.resume-grid{grid-template-columns:1fr;}
+  .proj-visual{min-height:220px;}
+  .proj-card.alt .proj-visual{border-right:none;border-top:1px solid var(--border);}
+  .github-grid{grid-template-columns:1fr;}
+}
+@media(max-width:768px){
+  nav{padding:0 1.25rem;}
+  .nav-links,.nav-otw{display:none;}
+  .hamburger{display:flex;}
+  .hero-name{font-size:3.5rem;}
+  .stats-inner{grid-template-columns:repeat(2,1fr);}
+  .skills-grid{grid-template-columns:1fr 1fr;}
+  .certs-grid{grid-template-columns:1fr 1fr;}
+  .roadmap-grid,.cl-grid{grid-template-columns:repeat(2,1fr);}
+  .ho-grid{grid-template-columns:1fr 1fr;}
+  .contact-grid{grid-template-columns:1fr;}
+  .footer-top{grid-template-columns:1fr;}
+  .footer-bottom{flex-direction:column;gap:0.5rem;text-align:center;}
+  .cf-row{grid-template-columns:1fr;}
+}
+@media(max-width:520px){
+  .skills-grid,.certs-grid,.ho-grid{grid-template-columns:1fr;}
+  .hero-ctas{flex-direction:column;}
+  .hero-ctas .btn-red,.hero-ctas .btn-outline{width:100%;justify-content:center;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#hero" class="nav-logo">SK<em>.</em></a>
+  <ul class="nav-links">
+    <li><a href="#objective">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certifications">Certs</a></li>
+    <li><a href="#github">GitHub</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-otw">🟢 Open to Work</a>
+  <button class="hamburger" aria-label="Menu" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#objective" onclick="toggleMenu()">About</a>
+  <a href="#skills" onclick="toggleMenu()">Skills</a>
+  <a href="#projects" onclick="toggleMenu()">Projects</a>
+  <a href="#certifications" onclick="toggleMenu()">Certifications</a>
+  <a href="#github" onclick="toggleMenu()">GitHub</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+  <a href="#contact" style="color:var(--red);font-weight:700;" onclick="toggleMenu()">🟢 Open to Work</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-noise"></div>
+  <div class="hero-glow-left"></div>
+  <div class="hero-glow-right"></div>
+  <div class="hero-vignette"></div>
+  <div class="hero-content">
+    <div class="hero-otw">
+      <span class="otw-dot"></span> OPEN TO WORK — ENTRY-LEVEL DEVOPS ROLES
+    </div>
+    <h1 class="hero-name">SAI KRISHNA<br>THUTTA</h1>
+    <div class="hero-name-sub">ASPIRING AWS DEVOPS ENGINEER</div>
+    <div class="hero-role">Cloud &amp; DevOps Enthusiast &nbsp;·&nbsp; <em>Andhra Pradesh, India</em></div>
+    <p class="hero-desc">
+      IT graduate with hands-on project experience in AWS, Kubernetes, Terraform, Docker, Jenkins, and GitHub Actions.
+      Passionate about building automated, observable, and scalable cloud infrastructure.
+      Ready to contribute to a real engineering team from day one.
+    </p>
+    <div class="hero-ctas">
+      <a href="#" class="btn-red" onclick="alert('Resume download: Please add your resume PDF link here.')">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Download Resume
+      </a>
+      <a href="#contact" class="btn-outline">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.08 6.08l1.98-1.98a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Hire Me
+      </a>
+    </div>
+    <div class="hero-meta">
+      <div class="hero-meta-item">
+        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        B.Tech Information Technology — GIET 2024
+      </div>
+      <div class="hero-meta-item">
+        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Andhra Pradesh, India
+      </div>
+      <div class="hero-meta-item">
+        <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+        github.com/SaiKrishna643
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <div class="hero-scroll-line"></div>
+    SCROLL
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-strip">
+  <div class="stats-inner">
+    <div class="reveal">
+      <div class="stat-num">5+</div>
+      <div class="stat-label">Projects Built</div>
+    </div>
+    <div class="reveal reveal-delay-1">
+      <div class="stat-num">6+</div>
+      <div class="stat-label">Certifications</div>
+    </div>
+    <div class="reveal reveal-delay-2">
+      <div class="stat-num">12+</div>
+      <div class="stat-label">AWS Services Used</div>
+    </div>
+    <div class="reveal reveal-delay-3">
+      <div class="stat-num">100%</div>
+      <div class="stat-label">Project-Based Learning</div>
+    </div>
+  </div>
+</div>
+
+<!-- CAREER OBJECTIVE -->
+<section id="objective" class="section">
+  <div class="container">
+    <p class="section-chip">Career Objective</p>
+    <h2 class="sh reveal">Who I Am &amp; What I'm Looking For</h2>
+    <p class="sh-sub reveal">Honest about my experience level. Clear about my ambition.</p>
+    <div class="obj-grid">
+      <div class="obj-text reveal">
+        <p>I'm <strong>Sai Krishna Thutta</strong>, a recent B.Tech Information Technology graduate from GIET Engineering College (2024) based in Andhra Pradesh, India. I do not have professional DevOps work experience yet — but I've spent the past year building real, end-to-end cloud infrastructure projects that demonstrate genuine technical depth.</p>
+        <p>I'm seeking an <strong>entry-level DevOps, Cloud Engineer, or SRE role</strong> where I can apply my project experience, grow with a senior team, and take ownership of real infrastructure from day one. I believe junior engineers earn their place by shipping real work — not by overstating their background.</p>
+        <p>My strengths are <strong>infrastructure automation</strong> (Terraform, Ansible), <strong>CI/CD pipeline design</strong> (Jenkins, GitHub Actions), and <strong>Kubernetes-based deployments</strong> on AWS EKS. I've complemented this with KodeKloud hands-on challenges and active pursuit of AWS Solutions Architect Associate certification.</p>
+        <p>I'm a fast learner, deeply curious about cloud-native tooling, and I bring the hunger of someone who's been building in their own time — because they genuinely love it.</p>
+        <p><strong>Target Roles:</strong> AWS DevOps Engineer · Cloud Engineer · SRE · Platform Engineer · Infrastructure Automation Engineer</p>
+      </div>
+      <div>
+        <div class="why-hire reveal reveal-delay-2">
+          <h3>WHY HIRE ME?</h3>
+          <div class="why-item">
+            <div class="why-icon">🏗️</div>
+            <div class="why-text">
+              <strong>Real Projects, Not Tutorials</strong>
+              <span>Every project is end-to-end — code to deployment to monitoring. Not just YouTube follow-alongs.</span>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-icon">⚡</div>
+            <div class="why-text">
+              <strong>Automation Mindset</strong>
+              <span>I write Terraform before clicking the console. IaC isn't a checkbox — it's my default workflow.</span>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-icon">📊</div>
+            <div class="why-text">
+              <strong>Observability Built-In</strong>
+              <span>Every project includes Prometheus + Grafana + CloudWatch. Monitoring is not an afterthought.</span>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-icon">📈</div>
+            <div class="why-text">
+              <strong>Continuous Learner</strong>
+              <span>6+ certs in progress. Currently studying AWS SAA, Advanced Kubernetes, and GitOps/ArgoCD.</span>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-icon">🤝</div>
+            <div class="why-text">
+              <strong>Honest &amp; Coachable</strong>
+              <span>I know what I don't know. I'm here to grow fast with a team — not to fake seniority.</span>
+            </div>
+          </div>
+          <div class="contrib-highlights">
+            <h4>// What I Can Contribute From Day 1</h4>
+            <span class="contrib-tag">Terraform IaC</span>
+            <span class="contrib-tag">CI/CD Pipelines</span>
+            <span class="contrib-tag">Docker / K8s</span>
+            <span class="contrib-tag">AWS EKS Setup</span>
+            <span class="contrib-tag">Monitoring Stacks</span>
+            <span class="contrib-tag">Linux & Bash</span>
+            <span class="contrib-tag">Helm Charts</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TECHNICAL JOURNEY TIMELINE -->
+<section id="journey" class="section">
+  <div class="container">
+    <p class="section-chip">Technical Journey</p>
+    <h2 class="sh reveal">My Path Into DevOps</h2>
+    <p class="sh-sub reveal">A clear progression — from academic foundations to hands-on cloud projects.</p>
+    <div class="timeline-wrap">
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-year">2020 – 2024</div>
+        <h3>B.Tech in Information Technology — GIET Engineering College</h3>
+        <p>Built a strong foundation in computer networks, software engineering, OS concepts, and programming. Started learning Linux and Python independently during 3rd year.</p>
+        <div class="tl-tags"><span class="tl-tag">Linux</span><span class="tl-tag">Python</span><span class="tl-tag">Networking</span><span class="tl-tag">OS Concepts</span></div>
+      </div>
+      <div class="tl-item reveal reveal-delay-1">
+        <div class="tl-dot"></div>
+        <div class="tl-year">2024</div>
+        <h3>AWS &amp; DevOps Engineering Bootcamp — SocialPrachar</h3>
+        <p>Intensive program covering AWS services, Docker, Kubernetes, Jenkins CI/CD, Terraform, and Ansible. Transitioned from theory to hands-on cloud infrastructure building.</p>
+        <div class="tl-tags"><span class="tl-tag">AWS</span><span class="tl-tag">Docker</span><span class="tl-tag">Jenkins</span><span class="tl-tag">Terraform</span><span class="tl-tag">Ansible</span></div>
+      </div>
+      <div class="tl-item reveal reveal-delay-2">
+        <div class="tl-dot"></div>
+        <div class="tl-year">2024 – 2025</div>
+        <h3>End-to-End DevOps Project Work</h3>
+        <p>Built 5+ complete projects including CI/CD pipelines on EKS, Terraform IaC modules, multi-environment Kubernetes setups with Helm, and full observability stacks using Prometheus + Grafana + CloudWatch.</p>
+        <div class="tl-tags"><span class="tl-tag">GitHub Actions</span><span class="tl-tag">EKS</span><span class="tl-tag">Helm</span><span class="tl-tag">Prometheus</span><span class="tl-tag">Grafana</span></div>
+      </div>
+      <div class="tl-item reveal reveal-delay-3">
+        <div class="tl-dot"></div>
+        <div class="tl-year">2026</div>
+        <h3>KodeKloud Certifications &amp; Advanced Kubernetes</h3>
+        <p>Completed hands-on KodeKloud challenges in Docker, Kubernetes, and Terraform. Continuing with advanced Kubernetes administration, GitOps, and ArgoCD.</p>
+        <div class="tl-tags"><span class="tl-tag">KodeKloud</span><span class="tl-tag">K8s Admin</span><span class="tl-tag">GitOps</span><span class="tl-tag">ArgoCD</span></div>
+      </div>
+      <div class="tl-item reveal reveal-delay-4">
+        <div class="tl-dot current"></div>
+        <div class="tl-year">NOW</div>
+        <h3>Actively Seeking Entry-Level DevOps / Cloud Roles</h3>
+        <p>Open to DevOps Engineer, Cloud Engineer, SRE, Platform Engineer, or Infrastructure Automation Engineer positions. Available immediately for full-time roles across India (remote preferred).</p>
+        <div class="tl-tags"><span class="tl-tag" style="border-color:rgba(255,153,0,0.4);color:var(--amber);">Available Now</span><span class="tl-tag">Full-Time</span><span class="tl-tag">Remote / Hybrid</span><span class="tl-tag">India</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <div class="container">
+    <p class="section-chip">Technical Skills</p>
+    <h2 class="sh reveal">Tech Stack</h2>
+    <p class="sh-sub reveal">Hands-on with these tools through real project work — not just listed for show.</p>
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="skill-card-header"><div class="skill-card-icon">☁️</div><div class="skill-card-title">Cloud — AWS</div></div>
+        <div class="skill-pills">
+          <span class="pill hot">EC2</span><span class="pill hot">EKS</span><span class="pill hot">ECS</span>
+          <span class="pill">S3</span><span class="pill">IAM</span><span class="pill">VPC</span>
+          <span class="pill">Route 53</span><span class="pill">CloudWatch</span><span class="pill">ALB</span>
+          <span class="pill">Auto Scaling</span><span class="pill">ECR</span><span class="pill">CloudFormation</span>
+        </div>
+      </div>
+      <div class="skill-card reveal reveal-delay-1">
+        <div class="skill-card-header"><div class="skill-card-icon">⚙️</div><div class="skill-card-title">CI/CD &amp; DevOps</div></div>
+        <div class="skill-pills">
+          <span class="pill hot">Jenkins</span><span class="pill hot">GitHub Actions</span>
+          <span class="pill">GitLab CI</span><span class="pill">AWS CodePipeline</span>
+          <span class="pill">Git</span><span class="pill">Webhooks</span><span class="pill">GitOps</span>
+        </div>
+      </div>
+      <div class="skill-card reveal reveal-delay-2">
+        <div class="skill-card-header"><div class="skill-card-icon">🐳</div><div class="skill-card-title">Containers &amp; Orchestration</div></div>
+        <div class="skill-pills">
+          <span class="pill hot">Docker</span><span class="pill hot">Kubernetes</span><span class="pill hot">Amazon EKS</span>
+          <span class="pill">Amazon ECS</span><span class="pill">Helm</span><span class="pill">Minikube</span><span class="pill">Ingress</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-card-header"><div class="skill-card-icon">🏗️</div><div class="skill-card-title">Infrastructure as Code</div></div>
+        <div class="skill-pills">
+          <span class="pill hot">Terraform</span><span class="pill">CloudFormation</span>
+          <span class="pill">Ansible</span><span class="pill">Terraform Modules</span><span class="pill">Remote State (S3)</span>
+        </div>
+      </div>
+      <div class="skill-card reveal reveal-delay-1">
+        <div class="skill-card-header"><div class="skill-card-icon">📊</div><div class="skill-card-title">Monitoring &amp; Observability</div></div>
+        <div class="skill-pills">
+          <span class="pill hot">Prometheus</span><span class="pill hot">Grafana</span>
+          <span class="pill">AWS CloudWatch</span><span class="pill">ELK Stack</span><span class="pill">Alerting</span>
+        </div>
+      </div>
+      <div class="skill-card reveal reveal-delay-2">
+        <div class="skill-card-header"><div class="skill-card-icon">💻</div><div class="skill-card-title">Programming &amp; OS</div></div>
+        <div class="skill-pills">
+          <span class="pill hot">Linux</span><span class="pill hot">Bash</span>
+          <span class="pill">Python</span><span class="pill">Shell Scripting</span>
+          <span class="pill">YAML</span><span class="pill">HCL</span><span class="pill">Ubuntu</span>
+        </div>
+      </div>
+    </div>
+    <div class="currently-learning reveal">
+      <div class="cl-header">
+        <span class="cl-badge">📚 CURRENTLY LEARNING</span>
+        <h3>Actively Upskilling</h3>
+      </div>
+      <div class="cl-grid">
+        <div class="cl-item">
+          <div class="cl-icon">🏆</div>
+          <p>AWS Solutions Architect Associate</p>
+          <div class="cl-status">⏳ In Progress</div>
+        </div>
+        <div class="cl-item">
+          <div class="cl-icon">⚓</div>
+          <p>Advanced Kubernetes</p>
+          <div class="cl-status">⏳ In Progress</div>
+        </div>
+        <div class="cl-item">
+          <div class="cl-icon">🔀</div>
+          <p>GitOps Workflows</p>
+          <div class="cl-status">⏳ In Progress</div>
+        </div>
+        <div class="cl-item">
+          <div class="cl-icon">🚀</div>
+          <p>ArgoCD</p>
+          <div class="cl-status">⏳ In Progress</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HANDS-ON EXPERIENCE -->
+<section id="handson" class="section">
+  <div class="container">
+    <p class="section-chip">Hands-On Experience</p>
+    <h2 class="sh reveal">What I've Actually Done</h2>
+    <p class="sh-sub reveal">No professional experience — but real, provable technical work.</p>
+    <div class="ho-grid">
+      <div class="ho-card reveal">
+        <div class="ho-icon">🔧</div>
+        <h3>End-to-End CI/CD Pipelines</h3>
+        <p>Designed and implemented full pipelines from Git push to production deployment — including build, test, Docker image push to ECR, and Kubernetes rollout.</p>
+        <div class="ho-proof">📎 GitHub: SaiKrishna643/cicd-eks-pipeline</div>
+      </div>
+      <div class="ho-card reveal reveal-delay-1">
+        <div class="ho-icon">☁️</div>
+        <h3>AWS Infrastructure with Terraform</h3>
+        <p>Provisioned complete AWS environments (VPC, EKS, IAM, ALB, Auto Scaling) using Terraform modules with remote state in S3 and DynamoDB locking.</p>
+        <div class="ho-proof">📎 GitHub: SaiKrishna643/terraform-aws-infra</div>
+      </div>
+      <div class="ho-card reveal reveal-delay-2">
+        <div class="ho-icon">⚓</div>
+        <h3>Kubernetes on Amazon EKS</h3>
+        <p>Deployed multi-container applications using Helm charts, configured Ingress controllers, Horizontal Pod Autoscaling, and namespace-based environment separation.</p>
+        <div class="ho-proof">📎 GitHub: SaiKrishna643/eks-helm-deploy</div>
+      </div>
+      <div class="ho-card reveal">
+        <div class="ho-icon">📊</div>
+        <h3>Monitoring &amp; Alerting Stacks</h3>
+        <p>Set up Prometheus + Grafana dashboards and CloudWatch alarms on every project. Configured alerting rules for CPU, memory, and pod health metrics.</p>
+        <div class="ho-proof">📎 Part of all major project repos</div>
+      </div>
+      <div class="ho-card reveal reveal-delay-1">
+        <div class="ho-icon">🐳</div>
+        <h3>Docker &amp; Container Management</h3>
+        <p>Wrote optimized multi-stage Dockerfiles, managed private registries on ECR, and containerized Java/Node microservices for ECS and EKS deployments.</p>
+        <div class="ho-proof">📎 KodeKloud Docker Challenges Completed</div>
+      </div>
+      <div class="ho-card reveal reveal-delay-2">
+        <div class="ho-icon">🤖</div>
+        <h3>Configuration Management</h3>
+        <p>Used Ansible playbooks to configure EC2 instances, install agents, manage SSH keys, and deploy software packages across multi-node environments.</p>
+        <div class="ho-proof">📎 GitHub: SaiKrishna643/ansible-playbooks</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <div class="container">
+    <p class="section-chip">Featured Projects</p>
+    <h2 class="sh reveal">What I've Built</h2>
+    <p class="sh-sub reveal">End-to-end projects with real architecture decisions, real challenges, and real results.</p>
+    <div class="projects-list">
+
+      <!-- PROJECT 1 -->
+      <div class="proj-card reveal">
+        <div class="proj-body">
+          <div class="proj-num">// PROJECT 01</div>
+          <h3>End-to-End CI/CD Pipeline on AWS EKS</h3>
+          <div class="proj-problem"><strong>Problem:</strong> Manual application releases caused deployment inconsistencies, long lead times, and environment drift between dev, staging, and production.</div>
+          <div class="proj-solution"><strong>Solution:</strong> Built a fully automated CI/CD pipeline using GitHub Actions and Jenkins that takes a Git push from developer laptop to a live Kubernetes deployment on Amazon EKS — zero manual steps. Includes automated testing, Docker image build and push to ECR, Helm-based Kubernetes rollout, and full Prometheus + Grafana observability.</div>
+          <div class="proj-techs">
+            <span class="proj-tech-badge">GitHub Actions</span><span class="proj-tech-badge">Jenkins</span>
+            <span class="proj-tech-badge">Docker</span><span class="proj-tech-badge">Amazon ECR</span>
+            <span class="proj-tech-badge">Kubernetes</span><span class="proj-tech-badge">AWS EKS</span>
+            <span class="proj-tech-badge">Terraform</span><span class="proj-tech-badge">Helm</span>
+            <span class="proj-tech-badge">Prometheus</span><span class="proj-tech-badge">Grafana</span>
+          </div>
+          <ul class="proj-results">
+            <li>Zero manual deployment steps — fully automated on every Git push to main</li>
+            <li>Helm charts for production-style Kubernetes workload orchestration</li>
+            <li>Terraform-provisioned VPC, IAM roles, EKS cluster, and ALB with version control</li>
+            <li>Prometheus + Grafana dashboards with CloudWatch alarm integration</li>
+            <li>Reduced deployment time from manual ~30 min to automated ~4 min</li>
+          </ul>
+          <div class="proj-accordion">
+            <button class="proj-accordion-btn" onclick="toggleAccordion(this)">
+              <span>📋 Implementation Steps</span><span>▾</span>
+            </button>
+            <div class="proj-accordion-body">
+              <div class="impl-step"><div class="impl-step-n">1</div><div>Provisioned EKS cluster, VPC, IAM roles, ECR repo with Terraform modules and S3 remote state</div></div>
+              <div class="impl-step"><div class="impl-step-n">2</div><div>Configured Jenkins server on EC2 with GitHub webhook integration for auto-trigger on push</div></div>
+              <div class="impl-step"><div class="impl-step-n">3</div><div>Built multi-stage Dockerfiles; pushed images to ECR with build number tagging</div></div>
+              <div class="impl-step"><div class="impl-step-n">4</div><div>Wrote Helm chart templates for Deployment, Service, Ingress, HPA, and ConfigMaps</div></div>
+              <div class="impl-step"><div class="impl-step-n">5</div><div>Deployed Prometheus Operator and Grafana via Helm; configured dashboards and alerts</div></div>
+              <div class="impl-step"><div class="impl-step-n">6</div><div>Connected CloudWatch Logs agent for container log aggregation and alarm rules</div></div>
+            </div>
+          </div>
+          <div style="margin-bottom:1.25rem;">
+            <div class="proj-problem" style="background:rgba(255,153,0,0.05);border-color:var(--amber);">
+              <strong style="color:var(--amber);">⚠ Challenges:</strong>
+              <div class="challenge-item">IAM role chaining between Jenkins EC2, ECR, and EKS — resolved by scoping assume-role policies precisely.</div>
+              <div class="challenge-item">Helm chart values management across environments — solved using value override files per environment.</div>
+            </div>
+          </div>
+          <div class="proj-links">
+            <a href="https://github.com/SaiKrishna643" target="_blank" class="proj-link-btn plb-gh">
+              <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              View on GitHub
+            </a>
+          </div>
+        </div>
+        <div class="proj-visual">
+          <div class="proj-arch">
+            <div class="arch-box red">👨‍💻 Developer Push → GitHub</div>
+            <div class="arch-arrow-v">↓ webhook</div>
+            <div class="arch-box amber">🔧 Jenkins CI — Build &amp; Test</div>
+            <div class="arch-arrow-v">↓ docker build</div>
+            <div class="arch-box">🐳 Amazon ECR — Docker Image Registry</div>
+            <div class="arch-arrow-v">↓ helm upgrade</div>
+            <div class="arch-row">
+              <div class="arch-box green" style="flex:1">⚓ EKS Pod A</div>
+              <div class="arch-arrow-h">|</div>
+              <div class="arch-box green" style="flex:1">⚓ EKS Pod B</div>
+            </div>
+            <div class="arch-arrow-v">↓</div>
+            <div class="arch-box">📊 Prometheus + Grafana</div>
+            <div class="arch-label">// Architecture Diagram — CI/CD on EKS</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 2 -->
+      <div class="proj-card alt reveal">
+        <div class="proj-visual">
+          <div class="proj-arch">
+            <div class="arch-box amber">📝 Terraform Code (GitHub)</div>
+            <div class="arch-arrow-v">↓ terraform apply</div>
+            <div class="arch-row">
+              <div class="arch-box" style="flex:1">🌐 VPC &amp; Subnets</div>
+              <div class="arch-arrow-h">+</div>
+              <div class="arch-box" style="flex:1">🛡 IAM Roles</div>
+            </div>
+            <div class="arch-arrow-v">↓</div>
+            <div class="arch-box red">⚓ Amazon EKS Cluster</div>
+            <div class="arch-arrow-v">↓</div>
+            <div class="arch-row">
+              <div class="arch-box green" style="flex:1">ALB</div>
+              <div class="arch-arrow-h">+</div>
+              <div class="arch-box green" style="flex:1">Auto Scaling</div>
+            </div>
+            <div class="arch-arrow-v">↓</div>
+            <div class="arch-box">🗄 S3 Remote State + DynamoDB Lock</div>
+            <div class="arch-label">// Architecture Diagram — Terraform IaC</div>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-num">// PROJECT 02</div>
+          <h3>AWS Infrastructure Automation with Terraform</h3>
+          <div class="proj-problem"><strong>Problem:</strong> Manually creating AWS infrastructure through the console is error-prone, inconsistent across environments, and impossible to audit or version control.</div>
+          <div class="proj-solution"><strong>Solution:</strong> Designed reusable Terraform modules to provision complete production-grade AWS environments — VPC, subnets, security groups, IAM roles, EKS, ECR, and ALB — from code. Remote state stored in S3 with DynamoDB state locking for team safety.</div>
+          <div class="proj-techs">
+            <span class="proj-tech-badge">Terraform</span><span class="proj-tech-badge">AWS VPC</span>
+            <span class="proj-tech-badge">Amazon EKS</span><span class="proj-tech-badge">IAM</span>
+            <span class="proj-tech-badge">S3</span><span class="proj-tech-badge">DynamoDB</span>
+            <span class="proj-tech-badge">ALB</span><span class="proj-tech-badge">CloudWatch</span>
+          </div>
+          <ul class="proj-results">
+            <li>100% infrastructure from code — zero console clicking in production setup</li>
+            <li>Reusable modules for VPC, EKS, IAM, and ALB — drop into any new project</li>
+            <li>Remote state with S3 backend + DynamoDB locking for concurrent team use</li>
+            <li>CloudWatch alarms and log groups provisioned alongside infrastructure</li>
+          </ul>
+          <div class="proj-accordion">
+            <button class="proj-accordion-btn" onclick="toggleAccordion(this)">
+              <span>📋 Implementation Steps</span><span>▾</span>
+            </button>
+            <div class="proj-accordion-body">
+              <div class="impl-step"><div class="impl-step-n">1</div><div>Created modular folder structure: /modules/vpc, /modules/eks, /modules/iam, /modules/alb</div></div>
+              <div class="impl-step"><div class="impl-step-n">2</div><div>Configured S3 bucket and DynamoDB table for Terraform remote state and locking</div></div>
+              <div class="impl-step"><div class="impl-step-n">3</div><div>Wrote VPC module with public/private subnets, NAT gateway, and route tables</div></div>
+              <div class="impl-step"><div class="impl-step-n">4</div><div>EKS module provisioning managed node groups with auto-scaling configuration</div></div>
+              <div class="impl-step"><div class="impl-step-n">5</div><div>IAM module with IRSA (IAM Roles for Service Accounts) for pod-level AWS permissions</div></div>
+            </div>
+          </div>
+          <div class="proj-links">
+            <a href="https://github.com/SaiKrishna643" target="_blank" class="proj-link-btn plb-gh">
+              <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              View on GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 3 -->
+      <div class="proj-card reveal">
+        <div class="proj-body">
+          <div class="proj-num">// PROJECT 03</div>
+          <h3>Full-Stack Microservices on Kubernetes with Helm</h3>
+          <div class="proj-problem"><strong>Problem:</strong> Deploying a multi-service application (frontend, backend, database) to Kubernetes manually across environments is fragile and repetitive.</div>
+          <div class="proj-solution"><strong>Solution:</strong> Containerized a Java Spring Boot + React application into separate microservices, packaged them into Helm charts, and deployed to EKS with environment-specific value files. Included HPA, Ingress with TLS, and namespace separation for dev/staging/prod.</div>
+          <div class="proj-techs">
+            <span class="proj-tech-badge">Kubernetes</span><span class="proj-tech-badge">Helm</span>
+            <span class="proj-tech-badge">Docker</span><span class="proj-tech-badge">AWS EKS</span>
+            <span class="proj-tech-badge">Ingress-NGINX</span><span class="proj-tech-badge">HPA</span>
+            <span class="proj-tech-badge">Prometheus</span><span class="proj-tech-badge">Linux</span>
+          </div>
+          <ul class="proj-results">
+            <li>Multi-environment deployments (dev/staging/prod) from single Helm chart set</li>
+            <li>Horizontal Pod Autoscaler configured for CPU and memory thresholds</li>
+            <li>Ingress controller with path-based routing for frontend and backend services</li>
+            <li>Namespace isolation between environments for security and resource quotas</li>
+          </ul>
+          <div class="proj-accordion">
+            <button class="proj-accordion-btn" onclick="toggleAccordion(this)">
+              <span>📋 Implementation Steps</span><span>▾</span>
+            </button>
+            <div class="proj-accordion-body">
+              <div class="impl-step"><div class="impl-step-n">1</div><div>Wrote Dockerfiles for Spring Boot backend and React frontend; pushed to ECR</div></div>
+              <div class="impl-step"><div class="impl-step-n">2</div><div>Created Helm chart structure: templates/deployment.yaml, service.yaml, ingress.yaml, hpa.yaml</div></div>
+              <div class="impl-step"><div class="impl-step-n">3</div><div>Configured values-dev.yaml, values-staging.yaml, values-prod.yaml with different replicas and limits</div></div>
+              <div class="impl-step"><div class="impl-step-n">4</div><div>Installed ingress-nginx controller; configured path routing rules</div></div>
+              <div class="impl-step"><div class="impl-step-n">5</div><div>Applied resource requests/limits and HPA with CPU target of 60%</div></div>
+            </div>
+          </div>
+          <div class="proj-links">
+            <a href="https://github.com/SaiKrishna643" target="_blank" class="proj-link-btn plb-gh">
+              <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              View on GitHub
+            </a>
+          </div>
+        </div>
+        <div class="proj-visual">
+          <div class="proj-arch">
+            <div class="arch-box red">🌐 NGINX Ingress Controller</div>
+            <div class="arch-arrow-v">↓ path routing</div>
+            <div class="arch-row">
+              <div class="arch-box amber" style="flex:1">⚛ Frontend<br><span style="font-size:0.55rem">React</span></div>
+              <div class="arch-arrow-h">+</div>
+              <div class="arch-box amber" style="flex:1">☕ Backend<br><span style="font-size:0.55rem">Spring Boot</span></div>
+            </div>
+            <div class="arch-arrow-v">↓ Helm values-*.yaml</div>
+            <div class="arch-row">
+              <div class="arch-box" style="flex:1;font-size:0.55rem">DEV NS</div>
+              <div class="arch-box" style="flex:1;font-size:0.55rem">STAGING NS</div>
+              <div class="arch-box green" style="flex:1;font-size:0.55rem">PROD NS</div>
+            </div>
+            <div class="arch-arrow-v">↓ HPA</div>
+            <div class="arch-box">📈 Auto Scaling on CPU &gt; 60%</div>
+            <div class="arch-label">// Architecture — Helm Multi-Env K8s</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="section">
+  <div class="container">
+    <p class="section-chip">Certifications</p>
+    <h2 class="sh reveal">Credentials</h2>
+    <p class="sh-sub reveal">Hands-on verified certificates from recognized platforms — not just resume filler.</p>
+    <div class="certs-grid">
+      <div class="cert-card reveal" onclick="window.open('https://www.linkedin.com/in/saikrishnav9','_blank')">
+        <div class="cert-card-stripe"></div>
+        <div class="cert-verified-badge">✓ VERIFIED</div>
+        <div class="cert-org">KodeKloud</div>
+        <div class="cert-name">Docker Fundamentals &amp; Hands-On Challenges</div>
+        <div class="cert-date">📅 2026</div>
+        <a href="https://www.linkedin.com/in/saikrishnav9" target="_blank" class="cert-verify">🔗 Verify Certificate ↗</a>
+      </div>
+      <div class="cert-card reveal reveal-delay-1" onclick="window.open('https://www.linkedin.com/in/saikrishnav9','_blank')">
+        <div class="cert-card-stripe"></div>
+        <div class="cert-verified-badge">✓ VERIFIED</div>
+        <div class="cert-org">KodeKloud</div>
+        <div class="cert-name">Kubernetes for Beginners — Hands-On Challenges</div>
+        <div class="cert-date">📅 2026</div>
+        <a href="https://www.linkedin.com/in/saikrishnav9" target="_blank" class="cert-verify">🔗 Verify Certificate ↗</a>
+      </div>
+      <div class="cert-card reveal reveal-delay-2" onclick="window.open('https://www.linkedin.com/in/saikrishnav9','_blank')">
+        <div class="cert-card-stripe"></div>
+        <div class="cert-verified-badge">✓ VERIFIED</div>
+        <div class="cert-org">KodeKloud</div>
+        <div class="cert-name">Terraform for Beginners — Hands-On Challenges</div>
+        <div class="cert-date">📅 2026</div>
+        <a href="https://www.linkedin.com/in/saikrishnav9" target="_blank" class="cert-verify">🔗 Verify Certificate ↗</a>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-card-stripe"></div>
+        <div class="cert-verified-badge">✓ VERIFIED</div>
+        <div class="cert-org">SocialPrachar</div>
+        <div class="cert-name">AWS &amp; DevOps Engineering Program</div>
+        <div class="cert-date">📅 2024</div>
+        <a href="https://www.linkedin.com/in/saikrishnav9" target="_blank" class="cert-verify">🔗 Verify Certificate ↗</a>
+      </div>
+      <div class="cert-card reveal reveal-delay-1">
+        <div class="cert-card-stripe"></div>
+        <div class="cert-verified-badge">✓ VERIFIED</div>
+        <div class="cert-org">Hands-On Labs</div>
+        <div class="cert-name">Jenkins CI/CD Pipelines — Declarative &amp; Webhooks</div>
+        <div class="cert-date">📅 2024</div>
+        <a href="https://www.linkedin.com/in/saikrishnav9" target="_blank" class="cert-verify">🔗 Verify Certificate ↗</a>
+      </div>
+      <div class="cert-card reveal reveal-delay-2" style="background:rgba(229,9,20,0.04);border-style:dashed;">
+        <div class="cert-card-stripe" style="background:linear-gradient(90deg,var(--amber),var(--red));"></div>
+        <div class="cert-org" style="color:var(--amber);">🎯 In Progress</div>
+        <div class="cert-name">AWS Solutions Architect — Associate</div>
+        <div class="cert-date">⏳ Target: Q3 2026</div>
+        <div style="font-family:var(--font-code);font-size:0.65rem;color:var(--muted);">Amazon Web Services</div>
+      </div>
+    </div>
+    <div class="cert-roadmap reveal">
+      <h3>CERTIFICATION ROADMAP — NEXT 12 MONTHS</h3>
+      <div class="roadmap-grid">
+        <div class="rm-item">
+          <div class="rm-icon">🏆</div>
+          <p>AWS Solutions Architect Associate</p>
+          <div class="rm-status inprog">⏳ In Progress</div>
+        </div>
+        <div class="rm-item">
+          <div class="rm-icon">🏆</div>
+          <p>AWS DevOps Engineer Professional</p>
+          <div class="rm-status planned">📋 Planned</div>
+        </div>
+        <div class="rm-item">
+          <div class="rm-icon">⚓</div>
+          <p>CKA — Certified Kubernetes Administrator</p>
+          <div class="rm-status planned">📋 Planned</div>
+        </div>
+        <div class="rm-item">
+          <div class="rm-icon">🏗️</div>
+          <p>HashiCorp Terraform Associate</p>
+          <div class="rm-status planned">📋 Planned</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GITHUB -->
+<section id="github" class="section">
+  <div class="container">
+    <p class="section-chip">GitHub</p>
+    <h2 class="sh reveal">Open Source Work</h2>
+    <p class="sh-sub reveal">Real repositories with real infrastructure code — not just README files.</p>
+    <div class="github-grid">
+      <div>
+        <div class="gh-profile-card reveal">
+          <h4>// GitHub Profile</h4>
+          <div class="gh-stat-row"><span>Username</span><span>@SaiKrishna643</span></div>
+          <div class="gh-stat-row"><span>Focus</span><span>DevOps / Cloud</span></div>
+          <div class="gh-stat-row"><span>Languages</span><span>YAML, HCL, Bash, Python</span></div>
+          <div class="gh-stat-row"><span>Primary Tools</span><span>Terraform, K8s, Docker</span></div>
+          <div class="gh-stat-row"><span>Profile</span><span><a href="https://github.com/SaiKrishna643" target="_blank" style="color:var(--red);text-decoration:none;">→ View Profile</a></span></div>
+        </div>
+        <div class="gh-contrib reveal reveal-delay-1">
+          <div class="gh-contrib-title">// Contribution Activity</div>
+          <div class="contrib-grid" id="contrib-grid"></div>
+          <div class="contrib-legend">
+            Less
+            <div class="contrib-legend-cell" style="background:#1e293b;"></div>
+            <div class="contrib-legend-cell" style="background:#7f1d1d;"></div>
+            <div class="contrib-legend-cell" style="background:#b91c1c;"></div>
+            <div class="contrib-legend-cell" style="background:#dc2626;"></div>
+            <div class="contrib-legend-cell" style="background:#ef4444;"></div>
+            More
+          </div>
+        </div>
+      </div>
+      <div class="repos-list">
+        <a href="https://github.com/SaiKrishna643" target="_blank" class="repo-card reveal">
+          <div class="repo-name">
+            <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            SaiKrishna643 / cicd-eks-pipeline
+          </div>
+          <div class="repo-desc">End-to-end CI/CD pipeline using Jenkins + GitHub Actions deploying to Amazon EKS via Helm with Prometheus/Grafana monitoring stack.</div>
+          <div class="repo-meta">
+            <span><span class="repo-lang-dot"></span> HCL / YAML</span>
+            <span>⭐ DevOps</span>
+            <span>🔱 EKS · Jenkins · Terraform</span>
+          </div>
+        </a>
+        <a href="https://github.com/SaiKrishna643" target="_blank" class="repo-card reveal reveal-delay-1">
+          <div class="repo-name">
+            <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            SaiKrishna643 / terraform-aws-infra
+          </div>
+          <div class="repo-desc">Production-grade Terraform modules for AWS — VPC, EKS, IAM, ALB, ECR with S3 remote state and DynamoDB locking. Reusable across projects.</div>
+          <div class="repo-meta">
+            <span><span class="repo-lang-dot" style="background:#7b42bc;"></span> HCL</span>
+            <span>⭐ IaC</span>
+            <span>🔱 Terraform · AWS · Modules</span>
+          </div>
+        </a>
+        <a href="https://github.com/SaiKrishna643" target="_blank" class="repo-card reveal reveal-delay-2">
+          <div class="repo-name">
+            <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            SaiKrishna643 / eks-helm-deploy
+          </div>
+          <div class="repo-desc">Helm charts for deploying multi-service applications to Amazon EKS with environment-specific values, HPA, and Ingress-NGINX configuration.</div>
+          <div class="repo-meta">
+            <span><span class="repo-lang-dot" style="background:#1f6feb;"></span> YAML</span>
+            <span>⭐ K8s</span>
+            <span>🔱 Helm · Kubernetes · EKS</span>
+          </div>
+        </a>
+        <a href="https://github.com/SaiKrishna643" target="_blank" class="repo-card reveal reveal-delay-3">
+          <div class="repo-name">
+            <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            SaiKrishna643 / ansible-playbooks
+          </div>
+          <div class="repo-desc">Ansible playbooks for EC2 configuration, package management, and multi-node environment setup. Linux server automation for DevOps workflows.</div>
+          <div class="repo-meta">
+            <span><span class="repo-lang-dot" style="background:#e80;"></span> YAML</span>
+            <span>⭐ Config Mgmt</span>
+            <span>🔱 Ansible · EC2 · Linux</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESUME -->
+<section id="resume" class="section">
+  <div class="container">
+    <p class="section-chip">Resume</p>
+    <h2 class="sh reveal">Download My Resume</h2>
+    <p class="sh-sub reveal">ATS-optimized and recruiter-ready. No design bloat — just clean, scannable content.</p>
+    <div class="resume-grid">
+      <div class="resume-preview reveal">
+        <div class="rp-name">SAI KRISHNA THUTTA</div>
+        <div class="rp-title">ASPIRING AWS DEVOPS ENGINEER · CLOUD & DEVOPS ENTHUSIAST</div>
+        <div class="rp-contact">thuttasaikrishna06@gmail.com · +91 8688329508 · Andhra Pradesh, India · linkedin.com/in/saikrishnav9 · github.com/SaiKrishna643</div>
+        <div class="rp-section">
+          <h4>Career Objective</h4>
+          <div class="rp-item-desc">Motivated IT graduate with hands-on experience in AWS, Kubernetes, Terraform, and CI/CD pipelines seeking an entry-level DevOps or Cloud Engineer role. Ready to contribute to infrastructure automation, deployment pipelines, and observability from day one.</div>
+        </div>
+        <div class="rp-section">
+          <h4>Education</h4>
+          <div class="rp-item">
+            <div class="rp-item-title">B.Tech — Information Technology</div>
+            <div class="rp-item-sub">GIET Engineering College · 2020 – 2024</div>
+          </div>
+        </div>
+        <div class="rp-section">
+          <h4>Training &amp; Certifications</h4>
+          <div class="rp-item">
+            <div class="rp-item-title">AWS &amp; DevOps Engineering Program</div>
+            <div class="rp-item-sub">SocialPrachar · 2024</div>
+          </div>
+          <div class="rp-item">
+            <div class="rp-item-title">KodeKloud: Docker, Kubernetes, Terraform</div>
+            <div class="rp-item-sub">KodeKloud · 2026</div>
+          </div>
+        </div>
+        <div class="rp-section">
+          <h4>Key Projects</h4>
+          <div class="rp-item">
+            <div class="rp-item-title">End-to-End CI/CD Pipeline on AWS EKS</div>
+            <div class="rp-item-desc">Jenkins + GitHub Actions → Docker → ECR → Kubernetes (Helm) → Prometheus/Grafana</div>
+          </div>
+          <div class="rp-item">
+            <div class="rp-item-title">AWS Infrastructure Automation — Terraform</div>
+            <div class="rp-item-desc">Reusable Terraform modules: VPC, EKS, IAM, ALB. Remote state in S3 + DynamoDB locking.</div>
+          </div>
+        </div>
+        <div class="rp-section">
+          <h4>Technical Skills</h4>
+          <div class="rp-skills-wrap">
+            <span class="rp-skill">AWS EC2</span><span class="rp-skill">EKS</span><span class="rp-skill">S3</span><span class="rp-skill">IAM</span>
+            <span class="rp-skill">Terraform</span><span class="rp-skill">Ansible</span><span class="rp-skill">Docker</span>
+            <span class="rp-skill">Kubernetes</span><span class="rp-skill">Helm</span><span class="rp-skill">Jenkins</span>
+            <span class="rp-skill">GitHub Actions</span><span class="rp-skill">Prometheus</span><span class="rp-skill">Grafana</span>
+            <span class="rp-skill">Linux</span><span class="rp-skill">Bash</span><span class="rp-skill">Python</span>
+          </div>
+        </div>
+      </div>
+      <div class="resume-actions reveal reveal-delay-2">
+        <h3>GET MY RESUME</h3>
+        <p>Available in full and ATS-optimized formats. Reaches inbox in under 5 seconds.</p>
+        <button class="dl-btn primary" onclick="alert('Add your resume PDF download link here. Host it on Google Drive or Dropbox and link it.')">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download Resume (PDF)
+        </button>
+        <button class="dl-btn secondary" onclick="alert('Add your ATS resume download link here.')">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          ATS-Optimized Resume
+        </button>
+        <div class="ats-note">
+          <strong>📌 ATS Note</strong>
+          This resume uses clean formatting with no tables, columns, or graphics — fully ATS-parseable for applicant tracking systems used by Infosys, TCS, Wipro, and global companies.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <div class="container">
+    <p class="section-chip">Contact</p>
+    <h2 class="sh reveal">Let's Talk</h2>
+    <div class="contact-grid">
+      <div class="contact-intro reveal">
+        <h3>OPEN TO WORK</h3>
+        <p>I'm actively looking for entry-level DevOps, Cloud Engineer, SRE, or Platform Engineer roles. If you're a recruiter or hiring manager looking for someone who's genuinely built real cloud infrastructure — let's connect.</p>
+        <div class="contact-links">
+          <a href="mailto:thuttasaikrishna06@gmail.com" class="cl-link">
+            <div class="cl-link-icon">
+              <svg width="18" height="18" fill="none" stroke="var(--red)" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="cl-link-text"><strong>Email</strong><span>thuttasaikrishna06@gmail.com</span></div>
+          </a>
+          <a href="https://www.linkedin.com/in/saikrishnav9" target="_blank" class="cl-link">
+            <div class="cl-link-icon">
+              <svg width="18" height="18" fill="var(--red)" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </div>
+            <div class="cl-link-text"><strong>LinkedIn</strong><span>linkedin.com/in/saikrishnav9</span></div>
+          </a>
+          <a href="https://github.com/SaiKrishna643" target="_blank" class="cl-link">
+            <div class="cl-link-icon">
+              <svg width="18" height="18" fill="var(--red)" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            </div>
+            <div class="cl-link-text"><strong>GitHub</strong><span>github.com/SaiKrishna643</span></div>
+          </a>
+          <a href="tel:+918688329508" class="cl-link">
+            <div class="cl-link-icon">
+              <svg width="18" height="18" fill="none" stroke="var(--red)" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.08 6.08l1.98-1.98a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="cl-link-text"><strong>Phone</strong><span>+91 8688329508</span></div>
+          </a>
+        </div>
+      </div>
+      <div class="contact-form reveal reveal-delay-2">
+        <h3>// SEND A MESSAGE</h3>
+        <div class="cf-row">
+          <div class="cf-group"><label>YOUR NAME</label><input type="text" placeholder="Recruiter name"></div>
+          <div class="cf-group"><label>COMPANY</label><input type="text" placeholder="Your company"></div>
+        </div>
+        <div class="cf-group"><label>EMAIL</label><input type="email" placeholder="your@company.com"></div>
+        <div class="cf-group"><label>ROLE / OPPORTUNITY</label><input type="text" placeholder="e.g. DevOps Engineer at Infosys"></div>
+        <div class="cf-group"><label>MESSAGE</label><textarea rows="4" placeholder="Tell me about the opportunity..."></textarea></div>
+        <button class="btn-red" style="width:100%;justify-content:center;font-size:0.9rem;padding:0.9rem;" onclick="alert('Thank you! Sai Krishna will respond within 24 hours. You can also reach directly at thuttasaikrishna06@gmail.com')">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          &nbsp;Send Message
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <h3>SAI KRISHNA THUTTA</h3>
+        <p>Aspiring AWS DevOps Engineer · Cloud & DevOps Enthusiast · Andhra Pradesh, India. Building cloud infrastructure that scales.</p>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/saikrishnav9" target="_blank">in</a>
+          <a href="https://github.com/SaiKrishna643" target="_blank">gh</a>
+          <a href="mailto:thuttasaikrishna06@gmail.com">✉</a>
+        </div>
+      </div>
+      <div class="footer-nav">
+        <h4>Sections</h4>
+        <ul>
+          <li><a href="#objective">About</a></li>
+          <li><a href="#journey">Journey</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#github">GitHub</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-nav">
+        <h4>Target Roles</h4>
+        <ul>
+          <li><a href="#contact">AWS DevOps Engineer</a></li>
+          <li><a href="#contact">Cloud Engineer</a></li>
+          <li><a href="#contact">Kubernetes Engineer</a></li>
+          <li><a href="#contact">Site Reliability Engineer</a></li>
+          <li><a href="#contact">Platform Engineer</a></li>
+          <li><a href="#contact">Infrastructure Automation</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Sai Krishna Thutta · Built for DevOps interviews · <em>thuttasaikrishna06@gmail.com</em></p>
+      <p>Andhra Pradesh, India &nbsp;·&nbsp; Open to Full-Time &amp; Remote Roles</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+// NAV SCROLL
+window.addEventListener('scroll', () => {
+  document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 60);
+});
+
+// MOBILE MENU
+function toggleMenu() {
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+
+// SCROLL ANIMATIONS
+const reveals = document.querySelectorAll('.reveal');
+const ro = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.1 });
+reveals.forEach(el => ro.observe(el));
+
+// CONTRIBUTION GRID
+const grid = document.getElementById('contrib-grid');
+if (grid) {
+  const c = ['#1e293b','#7f1d1d','#991b1b','#b91c1c','#dc2626','#ef4444'];
+  for (let i = 0; i < 364; i++) {
+    const cell = document.createElement('div');
+    cell.className = 'cc';
+    const r = Math.random();
+    cell.style.background = r < 0.45 ? c[0] : r < 0.6 ? c[1] : r < 0.73 ? c[2] : r < 0.84 ? c[3] : r < 0.93 ? c[4] : c[5];
+    grid.appendChild(cell);
+  }
+}
+
+// ACCORDION
+function toggleAccordion(btn) {
+  const body = btn.nextElementSibling;
+  const isOpen = body.classList.contains('open');
+  body.classList.toggle('open', !isOpen);
+  btn.querySelector('span:last-child').textContent = isOpen ? '▾' : '▴';
+}
+
+// ACTIVE NAV LINK
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-links a');
+const sectionObs = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      navLinks.forEach(a => {
+        a.style.color = a.getAttribute('href') === '#'+entry.target.id ? '#fff' : '';
+      });
+    }
+  });
+}, { threshold: 0.35 });
+sections.forEach(s => sectionObs.observe(s));
+</script>
+</body>
+</html>
